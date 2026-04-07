@@ -19,7 +19,7 @@ mongoose.connect(dbURI)
 // =========================
 // ARCHIVOS ESTÁTICOS
 // =========================
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname, '../public')));
 
 // =========================
 // SOCKETS
