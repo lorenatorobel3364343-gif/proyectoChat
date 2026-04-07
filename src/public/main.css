@@ -1,0 +1,71 @@
+/* Fondo general */
+body {
+    background: linear-gradient(to right, #5f2c82, #49a09d);
+}
+
+/* Header del chat */
+.custom-header {
+    background: linear-gradient(to right, #8E54E9, #C779D0);
+    color: white;
+    font-weight: bold;
+}
+
+/* Botón enviar */
+.custom-btn {
+    background: #8E54E9;
+    border: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.custom-btn:hover {
+    background: #6d3ccf;
+}
+
+/* Caja de mensajes */
+#messages {
+    background-color: #f4f0fa;
+}
+
+/* Mensajes de usuario */
+.message-user {
+    background: linear-gradient(to right, #8E54E9, #4776E6);
+    color: white;
+    text-align: left;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+/* Mensajes del sistema */
+.message-system {
+    background: #e6dcf5;
+    color: #5a4a7a;
+    text-align: center;
+    font-style: italic;
+    border-radius: 8px;
+}
+
+/* Lista de usuarios */
+.user-list-item {
+    padding: 6px;
+    border-bottom: 1px solid #d6c8f0;
+}
+
+/* Iconos */
+#user-list i {
+    color: #8E54E9;
+}
+
+#contentWrap {
+display: none;
+
+}
+
+.error {
+color: red;
+}
+
+.whisper{
+color: gray;
+font-style: italic
+}

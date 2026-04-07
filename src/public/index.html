@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat SENA</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+<link rel="stylesheet" href="css/main.css" />
+  </head>
+
+  <body>
+    <div class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+
+          <!-- LOGIN -->
+          <div id="nickname-container" class="card shadow">
+            <div class="card-header custom-header">
+              <h4 class="mb-0">
+                <i class="fa-regular fa-comment me-2"></i>Chat SENA
+              </h4>
+            </div>
+
+            <div class="card-body">
+              <form id="nickname-form">
+                <div class="mb-3">
+                  <label class="form-label">Elige un apodo:</label>
+                  <input
+                    type="text"
+                    class="form-control" 
+                    required minlength="2"
+                    id="nickname-input"
+                    placeholder="Ej: Lore123"
+                    required
+                  />
+                </div>
+
+                <div id="nickname-error" class="alert alert-danger d-none"></div>
+
+                <button type="submit" class="btn custom-btn w-100">
+                  Entrar al Chat
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- CHAT -->
+          <div id="chat-container" class="card shadow d-none">
+
+            <!-- HEADER -->
+            <div class="card-header custom-header d-flex justify-content-between align-items-center">
+              <h4 class="mb-0">
+                <i class="fa-regular fa-comments me-2"></i>Chat en Vivo
+              </h4>
+              <span id="user-count" class="badge bg-light text-dark">
+                0 usuarios
+              </span>
+            </div>
+
+            <div class="row g-0">
+
+              <!-- USUARIOS -->
+              <div class="col-4 border-end">
+                <div class="p-2 bg-light fw-bold">
+                  Conectados
+                </div>
+                <ul id="user-list" class="list-unstyled p-2"></ul>
+              </div>
+
+              <!-- MENSAJES -->
+              <div class="col-8">
+                <div id="messages" class="p-3"></div>
+
+                <form id="message-form" class="p-2 border-top">
+                  <div class="input-group">
+                    <input
+                      type="text"
+                      id="message-input"
+                      class="form-control"
+                      placeholder="Escribe tu mensaje..."
+                      autocomplete="off"
+                    />
+
+                    <button
+                      class="btn custom-btn"
+                      type="submit"
+                      id="send-button"
+                    >
+                      <i class="fa-regular fa-paper-plane"></i> Enviar
+                    </button>
+                  </div>
+                </form>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
